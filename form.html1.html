@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HtmlFormEx2.png</title>
+</head>
+<body>
+
+<form action="/submit-form" method="post">
+    
+    <fieldset>
+        <legend>Login</legend>
+        <label for="username">Username*</label>
+        <input type="text" id="username" name="username" required><br><br>
+        
+        <label for="password">Password*</label>
+        <input type="password" id="password" name="password" required>
+    </fieldset>
+
+    <fieldset>
+        <legend>Gender*</legend>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+    </fieldset>
+
+    <fieldset>
+        <legend>Programming Skill</legend>
+        <input type="checkbox" id="java" name="skill" value="java">
+        <label for="java">Java</label>
+        <input type="checkbox" id="cpp" name="skill" value="c++" checked>
+        <label for="cpp">C++</label>
+        <input type="checkbox" id="csharp" name="skill" value="c#">
+        <label for="csharp">C#</label>
+    </fieldset>
+
+    <fieldset>
+        <legend>Fruit</legend>
+        <label for="fruit">Choose a fruit:</label>
+        <select id="fruit" name="fruit">
+            <option value="apple">Apple</option>
+            <option value="banana" selected>Banana</option>
+            <option value="orange">Orange</option>
+        </select>
+    </fieldset>
+
+    <fieldset>
+        <legend>Enter your comment here</legend>
+        <textarea name="comment" rows="4" cols="30" placeholder="Enter your comment here"></textarea>
+    </fieldset>
+
+    <button type="submit">SEND</button>
+    <button type="reset">RESET</button>
+
+</form>
+
+</body>
+</html>
